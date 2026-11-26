@@ -225,8 +225,6 @@ python src/multi_beat_pipeline.py --image path/to/strip.png --model models/pvc_c
   image-based PVC counts can run high. No PVC burden percentage is shown for a short strip.
 - **Images are synthetic renderings** of real MIT-BIH beats; robustness on real photographs has
   only been checked by eye (`src/cv_unet/try_on_image.py`).
-- **Grid calibration needs visible grid lines**; with only the 5 mm lines visible the heart rate can
-  come out wrong by a factor of five.
 - **Single-lead rhythm strips only** (trained on Lead II), not 12-lead diagnostic sheets.
 - **Detection covers only the beats present in the image**; it cannot see beats outside the strip.
 - The R-peak detector was tuned on five MIT-BIH records; validate it on more before quoting a number.
